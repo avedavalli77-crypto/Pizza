@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+    <head>
+    
+        <title>Pizza</title>
+    </head>
+    <body>
+        <p>I love eating Pizza because its delicious !</p>
+        <img src="https://www.google.com/url?sa=i&url=https%3A%2F%2Funsplash.com%2Fs%2Fphotos%2Fpizza-slice&psig=AOvVaw0IlZdnWrqX1c_p6C8gjjvf&ust=1761663517057000&source=images&cd=vfe&opi=89978449&ved=0CBcQjhxqFwoTCLijzcHSxJADFQAAAAAdAAAAABAE">
+
+        <title>How To Make Pizzas</title>
+        <p>This is how to make a pizza</p>
+        <video src="https://www.youtube.com/watch?v=MDX8fylSisU">
+
+    </body>
+</html>
